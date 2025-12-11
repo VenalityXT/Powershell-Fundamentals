@@ -447,4 +447,4 @@ Everything from here becomes more scalable, readable, and maintainable.
 # Next Steps
 
 This repo is part of a broader scripting foundation series.  
-Check out the **Python** and **Bash** versions for matching automation patterns across languages.
+Check out the [**Python**](https://github.com/VenalityXT/Python-Fundamentals) and [**Bash**](https://github.com/VenalityXT/Bash-Fundamentals) versions for matching automation patterns across languages.
